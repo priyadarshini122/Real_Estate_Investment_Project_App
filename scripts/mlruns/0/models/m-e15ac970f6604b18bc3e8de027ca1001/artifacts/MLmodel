@@ -1,0 +1,22 @@
+artifact_path: file:C:/Users/Andhriaiah/Desktop/RealEstateProject/scripts/mlruns/0/models/m-e15ac970f6604b18bc3e8de027ca1001/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.10
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+mlflow_version: 3.7.0
+model_id: m-e15ac970f6604b18bc3e8de027ca1001
+model_size_bytes: 749083
+model_uuid: m-e15ac970f6604b18bc3e8de027ca1001
+prompts: null
+run_id: 7b8aa2b2a10b44788781a8089a1cf38c
+utc_time_created: '2025-12-12 06:11:10.438966'
